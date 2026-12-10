@@ -1,0 +1,180 @@
+{
+ "thresholds": {
+  "out_of_limits": 0.0,
+  "vel_max": 3.0,
+  "vel_p95": 1.3,
+  "acc_max": 30.0,
+  "jerk_p99": 200.0,
+  "torque_ratio": 0.7,
+  "body_depth": 0.01,
+  "arms_depth": 0.01,
+  "rest_error": 0.1,
+  "range_min": 0.3,
+  "hand_err_p95": 0.1,
+  "track_max": 0.15,
+  "track_rms": 0.05,
+  "saturation": 0.0,
+  "vibration": 0.004
+ },
+ "robots": {
+  "unitree_g1": {
+   "label": "Unitree G1",
+   "arm_dof": 7,
+   "gestures": 16,
+   "gestures_kept": 12,
+   "kept": [
+    "big",
+    "emphasize",
+    "explain",
+    "farewell",
+    "idle_talk",
+    "point_forward",
+    "point_left",
+    "point_right",
+    "shrug",
+    "small",
+    "think",
+    "welcome"
+   ],
+   "lost": [
+    "clap",
+    "hand_on_chest",
+    "raise_both",
+    "wave_hello"
+   ],
+   "candidates": 64,
+   "candidates_passed": 24,
+   "failures": {
+    "speed": 36,
+    "acceleration": 14,
+    "jerk": 12,
+    "arms_collide": 7,
+    "hits_body": 4,
+    "joint_limits": 2,
+    "saturates": 2,
+    "vibrates": 2
+   },
+   "seconds": 9.9
+  },
+  "unitree_h1": {
+   "label": "Unitree H1",
+   "arm_dof": 4,
+   "gestures": 16,
+   "gestures_kept": 12,
+   "kept": [
+    "big",
+    "emphasize",
+    "explain",
+    "farewell",
+    "hand_on_chest",
+    "idle_talk",
+    "point_forward",
+    "point_right",
+    "shrug",
+    "small",
+    "think",
+    "welcome"
+   ],
+   "lost": [
+    "clap",
+    "point_left",
+    "raise_both",
+    "wave_hello"
+   ],
+   "candidates": 64,
+   "candidates_passed": 24,
+   "failures": {
+    "speed": 39,
+    "jerk": 16,
+    "acceleration": 11,
+    "torque": 2,
+    "arms_collide": 1,
+    "tracking": 1,
+    "saturates": 1,
+    "vibrates": 1,
+    "hits_body": 1
+   },
+   "seconds": 10.8
+  },
+  "apptronik_apollo": {
+   "label": "Apptronik Apollo",
+   "arm_dof": 7,
+   "gestures": 16,
+   "gestures_kept": 2,
+   "kept": [
+    "hand_on_chest",
+    "small"
+   ],
+   "lost": [
+    "big",
+    "clap",
+    "emphasize",
+    "explain",
+    "farewell",
+    "idle_talk",
+    "point_forward",
+    "point_left",
+    "point_right",
+    "raise_both",
+    "shrug",
+    "think",
+    "wave_hello",
+    "welcome"
+   ],
+   "candidates": 64,
+   "candidates_passed": 3,
+   "failures": {
+    "torque": 57,
+    "saturates": 49,
+    "cannot_reach": 33,
+    "speed": 24,
+    "tracking": 23,
+    "acceleration": 16,
+    "jerk": 14,
+    "arms_collide": 11,
+    "vibrates": 11
+   },
+   "seconds": 12.3
+  },
+  "booster_t1": {
+   "label": "Booster T1",
+   "arm_dof": 4,
+   "gestures": 16,
+   "gestures_kept": 10,
+   "kept": [
+    "big",
+    "emphasize",
+    "explain",
+    "farewell",
+    "idle_talk",
+    "point_forward",
+    "point_right",
+    "small",
+    "think",
+    "welcome"
+   ],
+   "lost": [
+    "clap",
+    "hand_on_chest",
+    "point_left",
+    "raise_both",
+    "shrug",
+    "wave_hello"
+   ],
+   "candidates": 64,
+   "candidates_passed": 20,
+   "failures": {
+    "speed": 43,
+    "acceleration": 19,
+    "jerk": 16,
+    "arms_collide": 2,
+    "cannot_reach": 2,
+    "torque": 1,
+    "tracking": 1,
+    "vibrates": 1,
+    "hits_body": 1
+   },
+   "seconds": 13.0
+  }
+ }
+}

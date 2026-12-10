@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local config
+.env
+*.key
+
+# Local checkouts and caches
+mujoco_menagerie/
+.cache/
+MUJOCO_LOG.TXT
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

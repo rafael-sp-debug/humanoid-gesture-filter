@@ -1,0 +1,9 @@
+# retargeting, filter and rendering (CPU)
+numpy
+mujoco>=3.3
+pyyaml
+pillow
+imageio-ffmpeg   # MP4 encoding for the renders when ffmpeg is not installed
+
+# generation only (GPU machine): Kimodo, see README
+# pip install "git+https://github.com/nv-tlabs/kimodo.git"

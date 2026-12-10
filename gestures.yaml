@@ -1,0 +1,107 @@
+# Gesture catalogue: one text prompt per gesture, generated with Kimodo on the Unitree G1 skeleton.
+#
+# Every prompt says "standing still" and the generator pins the first and last frame to the rest pose, so a
+# gesture starts and ends in the same place on every robot. Arms only: the filter keeps the legs and waist fixed.
+#
+#   id         file name and label
+#   prompt     text given to Kimodo
+#   seconds    clip length
+#   kind       once (a gesture with a visible peak) | loop (low-energy background motion)
+#   expect     what a person would want to see; used for the review notes, not by the filter
+
+gestures:
+  - id: wave_hello
+    prompt: "A person standing still raises the right hand and waves hello, then lowers the arm."
+    seconds: 3.5
+    kind: once
+    expect: right hand above the shoulder, waving
+
+  - id: welcome
+    prompt: "A person standing still opens both arms outward with the palms up to welcome someone, then relaxes."
+    seconds: 3.5
+    kind: once
+    expect: both arms open to the sides
+
+  - id: point_left
+    prompt: "A person standing still points to the left with the left arm extended, then lowers it."
+    seconds: 3.5
+    kind: once
+    expect: left arm extended to the robot's left
+
+  - id: point_right
+    prompt: "A person standing still points to the right with the right arm extended, then lowers it."
+    seconds: 3.5
+    kind: once
+    expect: right arm extended to the robot's right
+
+  - id: point_forward
+    prompt: "A person standing still points straight ahead at the audience with the right hand, then lowers it."
+    seconds: 3.5
+    kind: once
+    expect: right arm pointing forward
+
+  - id: explain
+    prompt: "A person standing still explains something, moving both hands in front of the chest with the palms up."
+    seconds: 4.0
+    kind: loop
+    expect: small two-handed motion in front of the body
+
+  - id: emphasize
+    prompt: "A person standing still makes three short downward beats with the right hand to emphasize a point."
+    seconds: 3.5
+    kind: once
+    expect: three short beats of one hand
+
+  - id: shrug
+    prompt: "A person standing still shrugs with both palms turned up, then relaxes the arms."
+    seconds: 3.0
+    kind: once
+    expect: forearms out, palms up
+
+  - id: big
+    prompt: "A person standing still shows how big something is by spreading both hands wide apart in front of the body."
+    seconds: 3.5
+    kind: once
+    expect: hands wide apart in front
+
+  - id: small
+    prompt: "A person standing still shows something tiny by bringing both hands close together in front of the chest."
+    seconds: 3.5
+    kind: once
+    expect: hands close together in front of the chest
+
+  - id: think
+    prompt: "A person standing still thinks, bringing the right hand up to the chin, then lowers it."
+    seconds: 3.5
+    kind: once
+    expect: hand near the chin (close to the head on purpose)
+
+  - id: clap
+    prompt: "A person standing still claps the hands together three times in front of the chest."
+    seconds: 3.0
+    kind: once
+    expect: palms meet in front of the chest (hands touch on purpose)
+
+  - id: hand_on_chest
+    prompt: "A person standing still places the right hand on the chest to say thank you, then lowers it."
+    seconds: 3.5
+    kind: once
+    expect: hand on the chest (touches the body on purpose)
+
+  - id: farewell
+    prompt: "A person standing still waves goodbye with the left hand, then lowers the arm."
+    seconds: 3.5
+    kind: once
+    expect: left hand raised, waving
+
+  - id: raise_both
+    prompt: "A person standing still raises both arms high above the head to celebrate, then lowers them."
+    seconds: 3.5
+    kind: once
+    expect: both hands above the head
+
+  - id: idle_talk
+    prompt: "A person standing still talks calmly with small relaxed hand movements at waist height."
+    seconds: 4.0
+    kind: loop
+    expect: small background motion

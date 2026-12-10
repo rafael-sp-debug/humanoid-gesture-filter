@@ -1,0 +1,257 @@
+robot,gesture,candidate,passed,fails,slowed_by,seconds,hand_err_p95,vel_max,vel_p95,acc_max,jerk_p99,torque_ratio,torque_joint,body_depth,body_pair,arms_depth,arms_pair,limit_margin,out_of_limits,rest_error,range,track_max,track_rms,saturation,vibration
+unitree_g1,big,0,True,,1.65,5.72,0.0,2.5862,0.9383,12.1504,86.3265,0.2265,right_shoulder_pitch_joint,0.0,,0.0,,0.7256,0.0,0.0,1.3252,0.0209,0.0052,0.0,0.0002
+unitree_g1,big,1,False,speed,2.0,6.92,0.0,3.8134,1.1324,14.2402,69.2,0.1683,left_shoulder_pitch_joint,0.0,,0.0,,0.6087,0.0,0.0,1.97,0.0075,0.0031,0.0,0.0002
+unitree_g1,big,2,True,,1.31,4.54,0.0,2.5317,1.2045,15.8192,134.1871,0.2199,right_shoulder_pitch_joint,0.0,,0.0,,0.5425,0.0,0.0,0.93,0.0232,0.0063,0.0,0.0004
+unitree_g1,big,3,True,,2.0,6.92,0.0,2.837,0.8126,12.7823,77.0019,0.228,right_shoulder_pitch_joint,0.0,,0.0,,0.7868,0.0,0.0,1.1822,0.0175,0.0037,0.0,0.0003
+unitree_g1,clap,0,False,speed acceleration jerk arms_collide,2.0,5.92,0.0,4.1974,1.7986,40.7016,403.4033,0.236,left_shoulder_pitch_joint,0.0,,0.058,left_wrist_yaw_link#54 / right_wrist_pitch_link#67,0.5463,0.0,0.0,1.5931,0.04,0.0114,0.0,0.0016
+unitree_g1,clap,1,False,speed acceleration jerk arms_collide,2.0,5.92,0.0,4.9147,1.9133,33.897,342.9948,0.2172,left_shoulder_pitch_joint,0.0,,0.0469,left_wrist_yaw_link#54 / right_wrist_yaw_link#69,0.4095,0.0,0.0,1.7299,0.0273,0.0107,0.0,0.0012
+unitree_g1,clap,2,False,speed acceleration jerk arms_collide,2.0,5.92,0.0,4.1769,1.6723,43.7581,251.2304,0.249,right_shoulder_pitch_joint,0.0,,0.0378,left_wrist_yaw_link#54 / right_wrist_pitch_link#67,0.3566,0.0,0.0,1.42,0.0376,0.0077,0.0,0.0008
+unitree_g1,clap,3,False,speed jerk arms_collide,2.0,5.92,0.0,3.3569,1.3324,23.059,226.2627,0.2407,right_shoulder_pitch_joint,0.0,,0.0443,left_wrist_yaw_link#54 / right_wrist_pitch_link#67,0.889,0.0,0.0,1.2416,0.0231,0.007,0.0,0.0006
+unitree_g1,emphasize,0,True,,2.0,6.92,0.0,2.9905,0.6087,16.4881,73.6466,0.1542,right_shoulder_pitch_joint,0.0,,0.0,,0.5768,0.0,0.0,1.1981,0.0092,0.0035,0.0,0.0003
+unitree_g1,emphasize,1,False,speed acceleration,2.0,6.92,0.0,4.6477,1.1198,32.9426,144.2164,0.203,right_shoulder_pitch_joint,0.0033,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.7607,0.0,0.0,2.0119,0.0375,0.0081,0.0,0.0006
+unitree_g1,emphasize,2,False,speed acceleration,2.0,6.92,0.0,5.7614,0.7514,36.8347,99.2562,0.1751,right_shoulder_pitch_joint,0.0,,0.0,,0.6656,0.0,0.0,1.5648,0.0162,0.0041,0.0,0.0004
+unitree_g1,emphasize,3,True,,2.0,6.92,0.0,2.9431,0.6475,11.2647,65.1936,0.2095,right_shoulder_pitch_joint,0.0,,0.0,,1.0022,0.0,0.0,1.6226,0.0195,0.0067,0.0,0.0003
+unitree_g1,explain,0,True,,2.0,7.92,0.0,2.862,1.0808,14.3462,91.2699,0.1267,left_wrist_pitch_joint,0.0,,0.0,,0.3248,0.0,0.0,1.7066,0.0073,0.0029,0.0,0.0003
+unitree_g1,explain,1,True,,1.25,4.94,0.0,2.5973,0.8362,29.7096,158.1738,0.128,left_wrist_pitch_joint,0.0,,0.0,,1.0022,0.0,0.0,0.8227,0.0081,0.0029,0.0,0.0004
+unitree_g1,explain,2,False,speed,2.0,7.92,0.0,3.1274,1.0123,14.6983,53.3732,0.1437,right_wrist_pitch_joint,0.0,,0.0,,0.4539,0.0,0.0,1.791,0.0075,0.0026,0.0,0.0002
+unitree_g1,explain,3,True,,1.67,6.6,0.0,2.7423,0.9872,23.4469,96.1508,0.1292,right_wrist_pitch_joint,0.0,,0.0,,0.5618,0.0,0.0,1.4696,0.0065,0.0031,0.0,0.0003
+unitree_g1,farewell,0,False,speed acceleration jerk,2.0,6.92,0.0,4.107,1.2451,44.8797,209.34,0.2042,left_shoulder_pitch_joint,0.0,,0.0,,0.5959,0.0,0.0,1.2582,0.0186,0.0062,0.0,0.0005
+unitree_g1,farewell,1,True,,1.84,6.38,0.0,2.5913,0.9359,19.1122,95.5544,0.1288,left_wrist_pitch_joint,0.0,,0.0,,0.2703,0.0,0.0,1.7612,0.0106,0.0034,0.0,0.0003
+unitree_g1,farewell,2,False,speed,2.0,6.92,0.0,3.9257,1.1881,22.4911,166.2832,0.1372,left_wrist_pitch_joint,0.0052,left_wrist_yaw_link#54 / left_hip_roll_link#6,0.0,,0.2126,0.0,0.0,1.8188,0.0184,0.0048,0.0,0.0005
+unitree_g1,farewell,3,False,speed,2.0,6.92,0.0,3.2958,1.0917,23.5644,132.8454,0.1247,left_shoulder_pitch_joint,0.0,,0.0,,0.2411,0.0,0.0,1.7903,0.0145,0.0038,0.0,0.0003
+unitree_g1,hand_on_chest,0,False,speed,2.0,6.92,0.0,3.0315,0.5293,13.7376,66.0863,0.1405,right_wrist_pitch_joint,0.0,,0.0,,0.1207,0.0,0.0,2.0187,0.0156,0.0033,0.0,0.0002
+unitree_g1,hand_on_chest,1,False,speed,2.0,6.92,0.0,3.2332,0.6397,13.5386,68.013,0.1964,right_shoulder_pitch_joint,0.0,,0.0,,0.0249,0.0,0.0,2.1145,0.0203,0.0048,0.0,0.0004
+unitree_g1,hand_on_chest,2,False,speed,2.0,6.92,0.0,4.996,0.3992,25.1691,40.5378,0.1671,right_wrist_pitch_joint,0.0,,0.0,,0.1357,0.0,0.0,2.0882,0.0196,0.0038,0.0,0.0003
+unitree_g1,hand_on_chest,3,False,speed,2.0,6.92,0.0,4.0773,0.5728,19.2685,58.7145,0.1712,right_shoulder_pitch_joint,0.0,,0.0,,0.1425,0.0,0.0,1.9969,0.0174,0.004,0.0,0.0004
+unitree_g1,idle_talk,0,False,speed,2.0,7.92,0.0,3.0683,0.7457,21.6101,66.9342,0.1433,left_wrist_pitch_joint,0.0,,0.0,,0.5164,0.0,0.0,1.4499,0.007,0.0027,0.0,0.0003
+unitree_g1,idle_talk,1,True,,1.84,7.28,0.0,2.6867,1.0415,14.8098,100.4193,0.1388,left_wrist_pitch_joint,0.0,,0.0,,0.6726,0.0,0.0,1.3175,0.0107,0.0033,0.0,0.0003
+unitree_g1,idle_talk,2,False,speed,2.0,7.92,0.0,3.6648,0.7746,21.9806,97.2601,0.1368,right_shoulder_roll_joint,0.0,,0.0,,0.5316,0.0,0.0,1.4584,0.0125,0.0033,0.0,0.0003
+unitree_g1,idle_talk,3,False,speed,2.0,7.92,0.0,3.9078,0.8189,17.4879,69.4306,0.1467,left_wrist_pitch_joint,0.0,,0.0,,0.6698,0.0,0.0,1.3636,0.0085,0.0029,0.0,0.0003
+unitree_g1,point_forward,0,False,hits_body,2.0,6.92,0.0,2.715,1.0971,18.3573,83.7106,0.1744,right_shoulder_pitch_joint,0.0177,right_wrist_yaw_link#69 / right_hip_pitch_link#19,0.0,,0.9197,0.0,0.0,1.4678,0.0236,0.0063,0.0,0.0005
+unitree_g1,point_forward,1,True,,1.2,4.14,0.0,2.5376,1.2023,17.5379,116.3758,0.1987,right_shoulder_roll_joint,0.0,,0.0,,0.6824,0.0,0.0,1.385,0.034,0.009,0.0,0.0004
+unitree_g1,point_forward,2,True,,1.34,4.66,0.0,2.5006,1.0662,11.9297,88.0772,0.2357,right_shoulder_roll_joint,0.0,,0.0,,0.6392,0.0,0.0,1.6372,0.0223,0.0072,0.0,0.0003
+unitree_g1,point_forward,3,False,speed acceleration,1.73,5.98,0.0,3.301,0.6689,31.3206,106.6671,0.2536,right_shoulder_roll_joint,0.0009,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.6603,0.0,0.0,1.4071,0.0314,0.0069,0.0,0.0004
+unitree_g1,point_left,0,True,,2.0,6.92,0.0,2.8903,0.5642,25.4597,114.7235,0.2544,left_shoulder_roll_joint,0.0,,0.0,,0.6331,0.0,0.0,1.3648,0.0362,0.0074,0.0,0.0003
+unitree_g1,point_left,1,False,speed,2.0,6.92,0.0,5.1758,1.1588,25.8052,64.3321,0.2536,left_shoulder_roll_joint,0.0,,0.0,,0.4729,0.0,0.0,1.8525,0.0136,0.0034,0.0,0.0004
+unitree_g1,point_left,2,False,speed,2.0,6.92,0.0,4.0589,1.0481,20.1932,79.4479,0.2541,left_shoulder_roll_joint,0.0,,0.0,,0.6687,0.0,0.0,1.6532,0.0171,0.0034,0.0,0.0003
+unitree_g1,point_left,3,False,speed,2.0,6.92,0.0,3.7416,1.1849,17.7213,51.1783,0.2301,left_shoulder_roll_joint,0.0062,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.6528,0.0,0.0,1.6295,0.0126,0.004,0.0,0.0003
+unitree_g1,point_right,0,True,,1.26,4.34,0.0,2.5275,0.8589,20.613,162.3522,0.2318,right_shoulder_roll_joint,0.0,,0.0,,0.6757,0.0,0.0,1.3934,0.0288,0.0079,0.0,0.0005
+unitree_g1,point_right,1,True,,1.4,4.84,0.0,2.4861,0.785,9.609,77.3407,0.2326,right_shoulder_roll_joint,0.0,,0.0,,0.6539,0.0,0.0,1.4179,0.0255,0.0081,0.0,0.0002
+unitree_g1,point_right,2,False,speed,2.0,6.92,0.0,3.7213,0.7858,17.8814,71.5668,0.2393,right_shoulder_roll_joint,0.0,,0.0,,0.639,0.0,0.0,1.452,0.0141,0.0039,0.0,0.0003
+unitree_g1,point_right,3,False,speed,2.0,6.92,0.0,3.3978,0.8502,14.9473,55.9097,0.2394,right_shoulder_roll_joint,0.0,,0.0,,0.6441,0.0,0.0,1.4578,0.0144,0.0037,0.0,0.0002
+unitree_g1,raise_both,0,False,joint_limits speed acceleration jerk saturates vibrates,2.0,6.92,0.0,9.0264,3.0116,65.741,398.4914,0.1827,left_shoulder_roll_joint,0.0,,0.0,,-0.1309,0.007,0.0,3.1944,0.1145,0.0197,0.0613,0.0063
+unitree_g1,raise_both,1,False,joint_limits speed acceleration jerk saturates vibrates,2.0,6.92,0.0,15.4055,3.1941,145.6977,749.6067,0.2157,left_wrist_yaw_joint,0.0,,0.0,,-0.1249,0.0041,0.0,2.9017,0.1075,0.0136,0.0342,0.0068
+unitree_g1,raise_both,2,False,speed acceleration jerk hits_body,2.0,6.92,0.0,12.4912,2.422,81.6964,595.8178,0.1965,right_wrist_pitch_joint,0.0103,left_wrist_yaw_link#54 / left_hip_roll_link#6,0.0,,0.3902,0.0,0.0,3.1935,0.0476,0.0098,0.0,0.0013
+unitree_g1,raise_both,3,False,speed acceleration jerk,2.0,6.92,0.0,7.3765,2.2461,36.9353,250.9347,0.204,right_shoulder_pitch_joint,0.0,,0.0,,0.4646,0.0,0.0,2.9918,0.0359,0.0073,0.0,0.0004
+unitree_g1,shrug,0,True,,2.0,5.92,0.0,2.6416,1.2078,9.022,68.0035,0.1733,left_shoulder_roll_joint,0.0,,0.0,,0.4103,0.0,0.0,1.5811,0.0072,0.003,0.0,0.0002
+unitree_g1,shrug,1,False,speed,1.7,5.04,0.0,2.6444,1.379,14.9878,95.6303,0.1625,right_shoulder_roll_joint,0.0088,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.629,0.0,0.0,1.3732,0.0125,0.0038,0.0,0.0003
+unitree_g1,shrug,2,False,speed,2.0,5.92,0.0,2.9481,1.309,10.1114,55.8308,0.189,right_shoulder_roll_joint,0.0,,0.0,,0.2535,0.0,0.0,1.7385,0.0076,0.0025,0.0,0.0002
+unitree_g1,shrug,3,False,speed,2.0,5.92,0.0,5.0781,1.1929,28.0125,76.2728,0.1876,left_shoulder_roll_joint,0.003,left_wrist_yaw_link#54 / left_hip_roll_link#6,0.0,,0.1846,0.0,0.0,1.8054,0.0075,0.0021,0.0,0.0003
+unitree_g1,small,0,True,,1.48,5.12,0.0,2.6052,0.7296,14.6518,123.644,0.1856,right_shoulder_pitch_joint,0.0,,0.0,,0.9921,0.0,0.0,1.0995,0.0129,0.0036,0.0,0.0003
+unitree_g1,small,1,True,,1.91,6.6,0.0,2.8535,0.6514,15.8062,78.6846,0.1994,right_shoulder_pitch_joint,0.0,,0.0,,0.8253,0.0,0.0,1.2062,0.0194,0.0044,0.0,0.0003
+unitree_g1,small,2,True,,2.0,6.92,0.0,2.8903,0.6105,14.9664,47.5403,0.1576,right_shoulder_pitch_joint,0.0,,0.0,,0.5942,0.0,0.0,1.4375,0.0077,0.0041,0.0,0.0002
+unitree_g1,small,3,True,,2.0,6.92,0.0,2.9653,1.0249,18.9335,104.9126,0.1865,left_shoulder_pitch_joint,0.0,,0.0,,0.6235,0.0,0.0,1.5648,0.0137,0.0049,0.0,0.0003
+unitree_g1,think,0,False,arms_collide,1.58,5.46,0.0,2.4937,0.8433,9.7157,70.849,0.2007,right_shoulder_pitch_joint,0.0,,0.029,left_wrist_yaw_link#54 / right_shoulder_yaw_link#61,0.178,0.0,0.0,1.9655,0.0202,0.0052,0.0,0.0003
+unitree_g1,think,1,False,arms_collide,1.29,4.48,0.0,2.5291,1.2334,22.903,144.6272,0.2411,right_shoulder_pitch_joint,0.0,,0.0329,left_wrist_yaw_link#54 / right_shoulder_yaw_link#61,0.3292,0.0,0.0,1.8102,0.0424,0.0095,0.0,0.0006
+unitree_g1,think,2,True,,1.78,6.14,0.0,2.594,0.7615,13.139,54.8295,0.1703,right_shoulder_pitch_joint,0.0,,0.0,,0.2625,0.0,0.0,1.8884,0.0179,0.0039,0.0,0.0003
+unitree_g1,think,3,False,arms_collide,1.67,5.78,0.0,2.6391,0.9456,15.9616,83.322,0.172,right_shoulder_pitch_joint,0.0,,0.0221,left_wrist_yaw_link#54 / right_shoulder_yaw_link#61,0.3298,0.0,0.0,1.8096,0.0181,0.0044,0.0,0.0004
+unitree_g1,wave_hello,0,False,speed acceleration jerk hits_body,2.0,6.92,0.0,4.5443,1.3798,47.236,221.3295,0.184,right_shoulder_roll_joint,0.0137,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.7373,0.0,0.0,1.6145,0.0197,0.0055,0.0,0.0004
+unitree_g1,wave_hello,1,False,speed acceleration jerk,2.0,6.92,0.0,6.3125,2.1542,81.0635,593.143,0.2429,right_wrist_pitch_joint,0.0,,0.0,,0.5438,0.0,0.0,1.568,0.044,0.0129,0.0,0.0014
+unitree_g1,wave_hello,2,False,speed acceleration jerk hits_body,2.0,6.92,0.0,7.6831,1.9375,66.5371,507.057,0.2361,right_shoulder_pitch_joint,0.0275,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.6118,0.0,0.0,1.9103,0.0327,0.0095,0.0,0.0011
+unitree_g1,wave_hello,3,False,speed,2.0,6.92,0.0,3.6102,1.2784,26.6662,177.0703,0.1787,right_shoulder_pitch_joint,0.0049,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.5216,0.0,0.0,1.4777,0.0151,0.0041,0.0,0.0005
+unitree_g1,welcome,0,True,,1.61,5.58,0.0,2.541,1.2896,13.1449,84.6947,0.1768,right_shoulder_pitch_joint,0.0,,0.0,,0.5823,0.0,0.0,1.5227,0.0204,0.0042,0.0,0.0003
+unitree_g1,welcome,1,True,,1.62,5.6,0.0,2.4907,1.2666,11.7179,85.9376,0.182,right_shoulder_pitch_joint,0.0,,0.0,,0.4043,0.0,0.0,1.5684,0.0124,0.0047,0.0,0.0003
+unitree_g1,welcome,2,True,,1.64,5.7,0.0,2.691,1.029,14.9663,96.7963,0.1929,left_shoulder_pitch_joint,0.0,,0.0,,0.4854,0.0,0.0,1.5047,0.0193,0.0042,0.0,0.0003
+unitree_g1,welcome,3,False,speed,1.64,5.66,0.0,2.6355,1.3188,15.0958,108.4248,0.2012,right_shoulder_pitch_joint,0.0075,right_wrist_yaw_link#69 / right_hip_roll_link#21,0.0,,0.41,0.0,0.0,1.6847,0.0202,0.0052,0.0,0.0003
+unitree_h1,big,0,True,,1.45,5.02,0.0135,2.5561,1.276,15.3536,112.4883,0.2428,right_elbow,0.0,,0.0,,0.5658,0.0,0.0,1.1953,0.0293,0.0071,0.0,0.0003
+unitree_h1,big,1,True,,1.92,6.66,0.0084,2.5769,1.158,10.6684,65.0724,0.1895,right_elbow,0.0,,0.0,,0.5158,0.0,0.0,1.6596,0.0174,0.0055,0.0,0.0002
+unitree_h1,big,2,True,,1.44,4.98,0.0097,2.5472,1.1578,14.3826,114.2929,0.2312,left_elbow,0.0,,0.0,,0.5658,0.0,0.0,0.9752,0.025,0.0073,0.0,0.0004
+unitree_h1,big,3,True,,1.84,6.36,0.0115,2.7742,1.1069,14.6541,95.7006,0.2365,right_elbow,0.0,,0.0,,0.4363,0.0,0.0,1.0527,0.0262,0.006,0.0,0.0002
+unitree_h1,clap,0,False,speed jerk arms_collide,2.0,5.92,0.0085,3.6012,1.9069,28.7378,368.4634,0.3432,right_elbow,0.0,,0.0192,left_elbow_link#44 / right_elbow_link#52,0.4308,0.0,0.0,1.6376,0.0621,0.0255,0.0,0.0016
+unitree_h1,clap,1,False,speed jerk,2.0,5.92,0.0083,4.8132,2.1141,29.1141,339.5775,0.3966,right_elbow,0.0,,0.0,,0.43,0.0,0.0,1.6864,0.0602,0.0237,0.0,0.0012
+unitree_h1,clap,2,False,speed acceleration jerk,1.87,5.56,0.0098,3.4405,1.9468,42.0492,292.3204,0.345,left_shoulder_yaw,0.0,,0.0,,0.4862,0.0,0.0,1.2215,0.0858,0.0224,0.0,0.0008
+unitree_h1,clap,3,False,speed jerk,2.0,5.92,0.0081,3.1155,1.466,20.9841,221.6266,0.2637,right_elbow,0.0,,0.0,,0.3475,0.0,0.0,1.3013,0.0445,0.016,0.0,0.0005
+unitree_h1,emphasize,0,False,speed,2.0,6.92,0.0156,3.0623,0.6181,19.719,86.077,0.1971,right_shoulder_yaw,0.0,,0.0,,0.5607,0.0,0.0,1.4026,0.0337,0.0073,0.0,0.0003
+unitree_h1,emphasize,1,False,speed,2.0,6.92,0.012,3.6771,1.314,24.4743,131.3749,0.3149,right_elbow,0.0,,0.0,,0.54,0.0,0.0,1.4571,0.0431,0.0082,0.0,0.0003
+unitree_h1,emphasize,2,True,,1.86,6.44,0.0118,2.6426,1.0015,14.0966,80.7774,0.2269,right_elbow,0.0,,0.0,,0.557,0.0,0.0,1.5374,0.0272,0.0071,0.0,0.0002
+unitree_h1,emphasize,3,True,,2.0,6.92,0.0106,2.7297,0.83,10.2933,60.9321,0.1928,right_elbow,0.0,,0.0,,0.5217,0.0,0.0,1.5198,0.0214,0.0072,0.0,0.0001
+unitree_h1,explain,0,True,,1.78,7.04,0.0078,2.729,1.2258,13.9767,85.0066,0.1862,left_shoulder_yaw,0.0,,0.0,,0.4814,0.0,0.0,1.5234,0.0256,0.0071,0.0,0.0003
+unitree_h1,explain,1,False,jerk,1.0,3.96,0.0111,1.9672,0.8181,20.673,206.7906,0.1445,left_elbow,0.0,,0.0,,0.5658,0.0,0.0,0.5249,0.0249,0.0076,0.0,0.0007
+unitree_h1,explain,2,False,speed,1.43,5.68,0.0083,2.5896,1.3154,15.1698,93.2646,0.1772,right_elbow,0.0,,0.0,,0.4508,0.0,0.0,1.4454,0.0314,0.0093,0.0,0.0002
+unitree_h1,explain,3,False,speed jerk,1.0,3.96,0.0083,2.388,1.7082,20.6027,206.7882,0.2154,left_shoulder_yaw,0.0,,0.0,,0.5208,0.0,0.0,1.3555,0.0252,0.0111,0.0,0.0007
+unitree_h1,farewell,0,False,speed acceleration jerk,1.54,5.32,0.0106,2.7549,1.6015,34.7234,345.5171,0.2993,left_shoulder_yaw,0.0,,0.0,,0.4772,0.0,0.0,1.2747,0.0653,0.0231,0.0,0.0007
+unitree_h1,farewell,1,True,,1.62,5.6,0.0101,2.548,1.2054,12.5379,87.157,0.2209,left_elbow,0.0,,0.0,,0.3968,0.0,0.0,1.745,0.0233,0.0076,0.0,0.0002
+unitree_h1,farewell,2,False,speed,2.0,6.92,0.0112,3.3044,1.0203,14.8956,106.7096,0.2798,left_elbow,0.0,,0.0,,0.4269,0.0,0.0,1.7148,0.0286,0.0105,0.0,0.0003
+unitree_h1,farewell,3,True,,2.0,6.92,0.0131,2.9502,0.9726,13.2961,75.3179,0.2453,left_elbow,0.0,,0.0,,0.3143,0.0,0.0,1.8274,0.0241,0.0065,0.0,0.0002
+unitree_h1,hand_on_chest,0,True,,2.0,6.92,0.0107,2.9144,0.7707,13.1347,54.0767,0.2515,right_elbow,0.0,,0.0,,0.2891,0.0,0.0,1.9811,0.0263,0.0059,0.0,0.0002
+unitree_h1,hand_on_chest,1,False,speed,2.0,6.92,0.0126,3.1586,0.8439,13.1539,52.5111,0.2551,right_elbow,0.0,,0.0,,0.2081,0.0,0.0,2.0621,0.0282,0.0066,0.0,0.0002
+unitree_h1,hand_on_chest,2,False,speed,2.0,6.92,0.0117,4.8323,0.596,24.6359,40.2888,0.4072,right_elbow,0.0,,0.0,,0.3221,0.0,0.0,2.0006,0.0466,0.0095,0.0,0.0003
+unitree_h1,hand_on_chest,3,False,speed,2.0,6.92,0.0163,3.9027,0.6852,18.8919,40.5093,0.3269,right_elbow,0.0,,0.0,,0.3593,0.0,0.0,1.9109,0.0363,0.0074,0.0,0.0002
+unitree_h1,idle_talk,0,False,speed,1.0,3.96,0.0088,2.0475,1.4203,21.3722,167.0853,0.1803,left_shoulder_yaw,0.0,,0.0,,0.5315,0.0,0.0,1.1275,0.0292,0.01,0.0,0.0006
+unitree_h1,idle_talk,1,False,speed jerk,1.22,4.84,0.0075,2.4967,1.4327,16.961,224.6429,0.2231,right_elbow,0.0,,0.0,,0.4584,0.0,0.0,1.086,0.0306,0.0105,0.0,0.0007
+unitree_h1,idle_talk,2,True,,1.57,6.22,0.0084,2.6722,0.9917,15.1951,79.6952,0.221,left_shoulder_yaw,0.0,,0.0,,0.5658,0.0,0.0,1.3237,0.0253,0.0057,0.0,0.0004
+unitree_h1,idle_talk,3,True,,1.34,5.3,0.014,2.5745,1.1556,23.2125,160.5647,0.1774,left_shoulder_yaw,0.0,,0.0,,0.5658,0.0,0.0,1.2565,0.0377,0.0111,0.0,0.0006
+unitree_h1,point_forward,0,False,speed,1.92,6.66,0.0165,2.8933,1.3141,22.0669,80.0712,0.2326,right_shoulder_yaw,0.0,,0.0,,0.2537,0.0,0.0,1.4827,0.0425,0.0101,0.0,0.0002
+unitree_h1,point_forward,1,False,speed,1.33,4.58,0.0447,2.5617,1.3248,16.9583,107.7927,0.2305,right_shoulder_yaw,0.0,,0.0,,0.5658,0.0,0.0,1.4417,0.0316,0.0088,0.0,0.0003
+unitree_h1,point_forward,2,False,speed,1.17,4.06,0.0399,2.4868,1.6532,14.0125,89.1553,0.187,right_shoulder_yaw,0.0,,0.0,,0.3536,0.0,0.0,1.8529,0.033,0.0101,0.0,0.0002
+unitree_h1,point_forward,3,True,,2.0,6.92,0.0401,2.7169,0.826,9.3891,53.0894,0.1888,right_shoulder_yaw,0.0,,0.0,,0.452,0.0,0.0,1.4387,0.0254,0.0053,0.0,0.0002
+unitree_h1,point_left,0,False,speed acceleration jerk,2.0,6.92,0.0498,6.2258,0.8218,55.5541,238.4224,0.4766,left_shoulder_yaw,0.0,,0.0,,0.5561,0.0,0.0,2.2976,0.0795,0.0137,0.0,0.0013
+unitree_h1,point_left,1,False,speed,2.0,6.92,0.0461,4.9093,1.5348,24.3508,69.7013,0.3911,left_elbow,0.0,,0.0,,0.52,0.0,0.0,1.4943,0.0442,0.0113,0.0,0.0004
+unitree_h1,point_left,2,False,speed,2.0,6.92,0.0484,3.8202,1.1056,19.0791,78.6771,0.3009,left_elbow,0.0,,0.0,,0.5586,0.0,0.0,1.5938,0.0344,0.0079,0.0,0.0003
+unitree_h1,point_left,3,False,speed,2.0,6.92,0.0508,3.5204,1.3716,16.7846,59.7236,0.2811,left_elbow,0.0,,0.0,,0.5658,0.0,0.0,2.0792,0.0286,0.0075,0.0,0.0002
+unitree_h1,point_right,0,True,,1.58,5.48,0.0528,2.6455,1.1276,15.3052,109.53,0.2143,right_shoulder_yaw,0.0,,0.0,,0.5375,0.0,0.0,1.6008,0.0246,0.0087,0.0,0.0003
+unitree_h1,point_right,1,False,speed acceleration jerk,2.0,6.92,0.0534,7.5365,1.1871,78.8093,376.0526,0.6491,right_shoulder_yaw,0.0,,0.0,,0.4593,0.0,0.0,1.652,0.0932,0.0165,0.0,0.0033
+unitree_h1,point_right,2,False,speed,2.0,6.92,0.05,3.843,1.0795,18.5852,84.3763,0.3034,right_elbow,0.0,,0.0,,0.5575,0.0,0.0,2.2064,0.0311,0.0088,0.0,0.0003
+unitree_h1,point_right,3,True,,1.85,6.4,0.0495,2.5599,1.2189,13.5578,60.9022,0.1967,right_elbow,0.0,,0.0,,0.5627,0.0,0.0,1.4174,0.0238,0.0069,0.0,0.0002
+unitree_h1,raise_both,0,False,speed acceleration jerk,2.0,6.92,0.0341,6.7611,3.4844,56.0049,359.3841,0.5216,left_elbow,0.0,,0.0,,0.1185,0.0,0.0,2.8716,0.0792,0.0183,0.0,0.0023
+unitree_h1,raise_both,1,False,speed acceleration jerk torque tracking saturates vibrates,2.0,6.92,0.0416,11.0453,3.4641,205.419,1040.2707,1.2572,left_shoulder_yaw,0.0,,0.0,,0.0029,0.0,0.0,2.3535,0.3121,0.0364,0.0116,0.018
+unitree_h1,raise_both,2,False,speed acceleration jerk torque,2.0,6.92,0.0309,9.5824,2.8537,79.7765,608.7545,0.709,right_elbow,0.0011,left_elbow_link#44 / left_hip_pitch_link#7,0.0,,0.3445,0.0,0.0,2.6906,0.1216,0.0232,0.0,0.0025
+unitree_h1,raise_both,3,False,speed acceleration jerk,2.0,6.92,0.023,6.4395,2.6063,34.2501,286.306,0.3895,right_elbow,0.0,,0.0,,0.3509,0.0,0.0,2.7528,0.0575,0.0118,0.0,0.0005
+unitree_h1,shrug,0,True,,2.0,5.92,0.0092,2.647,1.2625,10.044,38.9437,0.1872,right_shoulder_yaw,0.0,,0.0,,0.557,0.0,0.0,1.5675,0.0182,0.0052,0.0,0.0001
+unitree_h1,shrug,1,False,speed,1.82,5.38,0.0109,2.6557,1.5935,15.7737,88.7882,0.1663,right_elbow,0.0,,0.0,,0.503,0.0,0.0,1.3345,0.0274,0.0063,0.0,0.0001
+unitree_h1,shrug,2,False,speed,1.74,5.16,0.0106,2.6008,1.5604,14.9684,74.068,0.2053,right_shoulder_yaw,0.0,,0.0,,0.4886,0.0,0.0,1.8022,0.0247,0.0067,0.0,0.0002
+unitree_h1,shrug,3,False,speed,1.67,4.94,0.0111,2.6941,1.4142,13.3094,64.2514,0.2089,right_shoulder_yaw,0.0,,0.0,,0.5221,0.0,0.0,1.4902,0.0216,0.006,0.0,0.0002
+unitree_h1,small,0,True,,1.42,4.9,0.0082,2.5999,0.8177,15.5406,110.8806,0.2408,right_elbow,0.0,,0.0,,0.525,0.0,0.0,0.9817,0.0277,0.0066,0.0,0.0004
+unitree_h1,small,1,True,,1.92,6.66,0.0078,2.8774,0.8821,15.8625,84.8885,0.2624,right_elbow,0.0,,0.0,,0.4839,0.0,0.0,1.0746,0.0291,0.0065,0.0,0.0002
+unitree_h1,small,2,True,,1.87,6.48,0.0091,2.8125,0.8151,15.5802,61.2773,0.1613,right_elbow,0.0,,0.0,,0.5658,0.0,0.0,1.3486,0.0289,0.006,0.0,0.0004
+unitree_h1,small,3,False,speed,1.94,6.72,0.0095,2.678,1.349,21.6069,135.2632,0.2173,left_elbow,0.0,,0.0,,0.4667,0.0,0.0,1.36,0.0337,0.0074,0.0,0.0002
+unitree_h1,think,0,True,,1.53,5.3,0.0083,2.5039,1.2551,8.7711,58.7816,0.1549,right_elbow,0.0,,0.0,,0.0796,0.0,0.0,1.9433,0.0207,0.006,0.0,0.0002
+unitree_h1,think,1,False,speed,1.28,4.42,0.0089,2.4985,1.4645,15.5181,141.405,0.2335,right_shoulder_pitch,0.0,,0.0,,0.106,0.0,0.0,1.9068,0.0425,0.0102,0.0,0.0005
+unitree_h1,think,2,True,,1.78,6.18,0.0103,2.6389,1.0188,13.2322,52.6783,0.2346,right_elbow,0.0,,0.0,,0.191,0.0,0.0,1.8224,0.0253,0.0055,0.0,0.0001
+unitree_h1,think,3,True,,1.69,5.84,0.0095,2.6494,1.1188,13.454,43.5608,0.2401,right_elbow,0.0,,0.0,,0.0754,0.0,0.0,1.8153,0.0261,0.0056,0.0,0.0002
+unitree_h1,wave_hello,0,False,speed acceleration,1.98,6.84,0.0236,2.738,1.5362,33.4284,158.6942,0.2797,right_shoulder_yaw,0.0,,0.0,,0.3781,0.0,0.0,1.5785,0.0609,0.0135,0.0,0.0004
+unitree_h1,wave_hello,1,False,speed acceleration jerk,2.0,6.92,0.0158,4.0564,2.3721,54.5904,463.6201,0.4467,right_shoulder_yaw,0.0,,0.0,,0.371,0.0,0.0,1.8208,0.0894,0.0328,0.0,0.0016
+unitree_h1,wave_hello,2,False,speed acceleration jerk hits_body,2.0,6.92,0.0232,4.6416,1.7261,62.4649,384.9829,0.4914,right_shoulder_yaw,0.0226,right_elbow_link#52 / right_hip_pitch_link#21,0.0,,0.2477,0.0,0.0,1.3998,0.1008,0.024,0.0,0.001
+unitree_h1,wave_hello,3,False,speed,2.0,6.92,0.0127,3.1002,1.3072,23.0169,155.6567,0.2625,right_elbow,0.0,,0.0,,0.5115,0.0,0.0,1.2722,0.0402,0.0151,0.0,0.0003
+unitree_h1,welcome,0,False,speed,1.41,4.88,0.0275,2.6194,1.4808,16.4706,96.4299,0.2601,left_elbow,0.0,,0.0,,0.5557,0.0,0.0,1.3403,0.0333,0.0077,0.0,0.0003
+unitree_h1,welcome,1,False,speed,1.19,4.12,0.0382,2.4932,1.4995,14.0076,120.353,0.2054,right_shoulder_yaw,0.0,,0.0,,0.5418,0.0,0.0,1.1509,0.0275,0.0088,0.0,0.0004
+unitree_h1,welcome,2,True,,1.79,6.2,0.0192,2.7268,0.9206,14.1038,65.9229,0.2401,right_elbow,0.0,,0.0,,0.5637,0.0,0.0,1.4142,0.0266,0.0057,0.0,0.0002
+unitree_h1,welcome,3,True,,1.95,6.76,0.0286,2.6635,1.2748,10.554,69.5686,0.2079,right_shoulder_yaw,0.0,,0.0,,0.5435,0.0,0.0,1.5168,0.0203,0.006,0.0,0.0001
+apptronik_apollo,big,0,False,torque cannot_reach tracking saturates,1.27,4.4,0.1698,2.5022,1.1227,18.4295,141.7324,1.386,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.1988,0.1739,0.0429,0.0959,0.0015
+apptronik_apollo,big,1,False,torque cannot_reach saturates,1.69,5.84,0.3084,2.7454,0.9944,23.5744,96.3382,1.497,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2828,0.1371,0.0254,0.0567,0.0015
+apptronik_apollo,big,2,False,torque saturates,1.27,4.4,0.0124,2.5093,0.965,15.0977,120.2956,1.2355,l_shoulder_ie,0.0,,0.0,,0.0,0.0,0.0,0.8541,0.0473,0.01,0.0495,0.0008
+apptronik_apollo,big,3,False,torque saturates,1.87,6.48,0.0924,2.8636,0.5995,15.4951,98.3063,1.3597,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9685,0.1438,0.0299,0.0968,0.001
+apptronik_apollo,clap,0,False,speed jerk torque arms_collide saturates,2.0,5.92,0.0754,3.3704,1.5348,27.4081,308.5406,1.292,l_shoulder_ie,0.0,,0.082,collision_l_hand_plate / collision_r_hand_plate,-0.0,0.0,0.0,1.5951,0.0651,0.0143,0.0576,0.0013
+apptronik_apollo,clap,1,False,speed acceleration jerk torque arms_collide tracking saturates,2.0,5.92,0.044,4.3848,1.6433,30.1561,293.3747,1.7747,r_shoulder_ie,0.0,,0.0746,collision_l_hand_plate / collision_r_hand_plate,-0.0,0.0,0.0,1.6149,0.266,0.0522,0.0983,0.0029
+apptronik_apollo,clap,2,False,acceleration jerk torque arms_collide tracking saturates,2.0,5.92,0.0417,2.8011,1.2745,31.3305,217.2799,1.5328,l_shoulder_ie,0.0,,0.0612,collision_l_hand_plate / collision_r_hand_plate,-0.0,0.0,0.0,1.3261,0.2117,0.0434,0.0811,0.0016
+apptronik_apollo,clap,3,False,torque arms_collide saturates,1.94,5.76,0.0123,2.7755,1.1931,21.4672,196.2224,1.4078,l_shoulder_ie,0.0,,0.0632,collision_l_hand_plate / collision_cylinder_r_arm,-0.0,0.0,0.0,1.3628,0.1172,0.0231,0.0589,0.0006
+apptronik_apollo,emphasize,0,False,speed acceleration torque saturates vibrates,2.0,6.92,0.0127,3.8747,0.4066,37.4187,92.304,1.7136,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.0628,0.0793,0.016,0.0431,0.005
+apptronik_apollo,emphasize,1,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.4177,7.6812,0.7955,100.5569,344.023,2.882,r_shoulder_aa,0.0,,0.0,,-0.0,0.0,0.0,1.8108,0.4808,0.0735,0.1062,0.0114
+apptronik_apollo,emphasize,2,False,torque cannot_reach saturates,1.81,6.26,0.1785,2.8096,0.6082,16.0155,73.4873,1.5345,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.4093,0.1426,0.0263,0.0468,0.0007
+apptronik_apollo,emphasize,3,False,torque tracking saturates,1.83,6.32,0.0532,2.6381,0.6914,17.3282,66.3146,1.4199,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.5142,0.1831,0.0381,0.0641,0.0007
+apptronik_apollo,explain,0,False,torque cannot_reach saturates,1.68,6.64,0.1388,2.7135,0.9147,14.6151,78.4812,1.3443,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.4344,0.086,0.0154,0.0366,0.0006
+apptronik_apollo,explain,1,False,torque,1.0,3.96,0.0352,1.8294,0.5665,17.7459,96.4373,0.9068,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.5451,0.0076,0.0032,0.0,0.0002
+apptronik_apollo,explain,2,False,torque saturates,1.31,5.18,0.0958,2.6397,1.0683,26.5094,137.8414,1.3625,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.3282,0.113,0.0241,0.1224,0.0016
+apptronik_apollo,explain,3,False,speed torque saturates,1.0,3.96,0.0251,2.3822,1.3715,16.5788,157.6624,1.2484,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2711,0.0859,0.0181,0.1058,0.0014
+apptronik_apollo,farewell,0,False,acceleration jerk torque cannot_reach tracking saturates,1.69,5.86,0.1981,2.9778,1.1546,33.5396,228.2287,1.4282,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.4894,0.1635,0.0343,0.0771,0.0015
+apptronik_apollo,farewell,1,False,torque cannot_reach tracking saturates,1.5,5.2,0.1495,2.5417,0.6352,19.0167,81.6982,1.3825,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.6429,0.153,0.0338,0.0658,0.0018
+apptronik_apollo,farewell,2,False,speed torque cannot_reach saturates,2.0,6.92,0.1429,3.0062,0.689,13.4592,82.6828,1.3356,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.6122,0.1153,0.0222,0.0473,0.0009
+apptronik_apollo,farewell,3,False,torque cannot_reach,2.0,6.92,0.1721,2.7804,0.7385,13.2735,61.8625,0.9237,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.7193,0.0066,0.0038,0.0,0.0004
+apptronik_apollo,hand_on_chest,0,True,,2.0,6.92,0.0491,2.9377,0.3415,13.2395,45.0291,0.5544,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.9454,0.009,0.0035,0.0,0.0002
+apptronik_apollo,hand_on_chest,1,False,speed torque,2.0,6.92,0.054,3.2472,0.5626,16.1909,48.3546,0.8703,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.9454,0.0106,0.0029,0.0,0.0004
+apptronik_apollo,hand_on_chest,2,False,speed torque,2.0,6.92,0.0116,4.8966,0.3112,25.0938,25.0397,0.7884,r_elbow_fe,0.0,,0.0,,-0.0,0.0,0.0,2.005,0.0121,0.0029,0.0,0.0002
+apptronik_apollo,hand_on_chest,3,False,speed torque,2.0,6.92,0.0245,3.9517,0.5313,19.3624,30.515,0.7167,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,2.035,0.0098,0.0028,0.0,0.0002
+apptronik_apollo,idle_talk,0,False,torque saturates,1.0,3.96,0.0603,1.9533,1.2223,18.087,154.955,1.0592,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.0691,0.0147,0.0041,0.0172,0.0004
+apptronik_apollo,idle_talk,1,False,jerk torque saturates,1.08,4.28,0.0874,2.4884,1.1606,23.1521,251.1388,1.2874,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9686,0.0557,0.0114,0.1185,0.002
+apptronik_apollo,idle_talk,2,False,torque cannot_reach saturates,1.48,5.86,0.1202,2.6542,0.7389,15.6758,83.555,1.4502,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9425,0.108,0.0207,0.0425,0.0007
+apptronik_apollo,idle_talk,3,False,torque saturates,1.53,6.04,0.0264,2.5916,0.7763,20.1448,97.2854,1.1089,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2327,0.0193,0.0034,0.0205,0.0007
+apptronik_apollo,point_forward,0,False,torque saturates,1.98,6.86,0.0375,2.677,1.0282,20.2612,74.2261,1.449,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,2.0791,0.0981,0.0156,0.029,0.0013
+apptronik_apollo,point_forward,1,False,torque tracking saturates,1.33,4.6,0.0285,2.5099,0.8202,16.9449,86.6516,1.3686,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2413,0.1552,0.0383,0.0807,0.0009
+apptronik_apollo,point_forward,2,False,torque saturates,1.14,3.94,0.0893,2.4749,0.6704,22.6778,105.0702,1.2286,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.3219,0.0483,0.0106,0.0515,0.0007
+apptronik_apollo,point_forward,3,False,torque saturates,1.65,5.7,0.0428,2.5597,0.5032,16.816,63.7908,1.3449,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2722,0.1214,0.0248,0.0525,0.001
+apptronik_apollo,point_left,0,False,speed acceleration torque tracking saturates vibrates,2.0,6.92,0.0347,4.5607,0.4688,55.2861,100.819,2.3737,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2827,0.2267,0.0382,0.0569,0.0065
+apptronik_apollo,point_left,1,False,speed torque cannot_reach saturates,2.0,6.92,0.1556,4.6611,1.0054,24.1274,81.6258,1.3633,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.8442,0.1253,0.0237,0.0454,0.0009
+apptronik_apollo,point_left,2,False,speed acceleration torque cannot_reach tracking saturates,2.0,6.92,0.1044,3.389,0.8021,34.2603,122.7072,1.737,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.5444,0.2132,0.0453,0.0802,0.0027
+apptronik_apollo,point_left,3,False,speed torque cannot_reach saturates,2.0,6.92,0.1198,3.2044,1.0087,19.5554,86.9813,1.23,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.5834,0.0658,0.0142,0.0827,0.0013
+apptronik_apollo,point_right,0,False,torque saturates,1.61,5.58,0.0312,2.6471,0.5679,12.6644,44.1438,1.4408,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2876,0.1286,0.0262,0.0523,0.0007
+apptronik_apollo,point_right,1,False,speed torque saturates,1.74,6.02,0.038,3.0016,0.5645,25.0708,64.6245,1.6195,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2917,0.129,0.0226,0.0319,0.0022
+apptronik_apollo,point_right,2,False,speed acceleration torque tracking saturates,2.0,6.92,0.0264,3.9698,0.6865,41.4807,103.9627,2.0796,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.5299,0.2181,0.0468,0.1071,0.0033
+apptronik_apollo,point_right,3,False,speed torque,2.0,6.92,0.0341,3.2636,0.7142,13.5292,56.284,0.8608,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.4487,0.0106,0.0039,0.0,0.0002
+apptronik_apollo,raise_both,0,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.3722,9.2797,1.7846,80.7669,451.7523,2.167,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,2.6528,0.3736,0.0594,0.1035,0.0051
+apptronik_apollo,raise_both,1,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.6633,13.9108,1.6253,136.4349,481.752,2.8052,r_shoulder_aa,0.0,,0.0,,-0.0,0.0,0.0,2.3438,0.7832,0.1206,0.0828,0.0147
+apptronik_apollo,raise_both,2,False,speed acceleration jerk torque arms_collide cannot_reach tracking saturates vibrates,2.0,6.92,0.4216,11.5151,1.9348,131.703,1039.9769,3.4259,l_shoulder_aa,0.0,,0.0376,collision_l_hand_plate / collision_r_hand_plate,-0.0,0.0,0.0,2.5275,0.5654,0.1405,0.2055,0.0172
+apptronik_apollo,raise_both,3,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.717,10.291,1.6186,143.335,470.9264,3.8818,r_shoulder_aa,0.0,,0.0,,-0.0,0.0,0.0,2.3895,0.6396,0.097,0.1279,0.0184
+apptronik_apollo,shrug,0,False,torque cannot_reach tracking saturates,2.0,5.92,0.2727,2.8022,0.8051,23.9297,63.0165,1.5019,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.1681,0.19,0.0371,0.053,0.002
+apptronik_apollo,shrug,1,False,torque cannot_reach saturates,1.92,5.68,0.3226,2.7543,0.8156,15.6344,94.0906,1.4371,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9699,0.1323,0.0262,0.1153,0.0008
+apptronik_apollo,shrug,2,False,torque cannot_reach tracking saturates,1.87,5.52,0.1474,2.6274,0.8651,17.3065,92.1248,1.4222,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9425,0.1602,0.0359,0.0645,0.0013
+apptronik_apollo,shrug,3,False,torque cannot_reach saturates,1.78,5.28,0.1898,2.7329,0.8962,14.1672,80.5059,1.4678,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9425,0.1291,0.0284,0.0597,0.0009
+apptronik_apollo,small,0,True,,1.42,4.9,0.041,2.5986,0.7147,15.3539,82.6382,0.5705,l_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9824,0.008,0.0024,0.0,0.0002
+apptronik_apollo,small,1,False,arms_collide,1.86,6.44,0.0157,2.8529,0.614,15.7981,68.6942,0.6471,r_shoulder_ie,0.0,,0.011,collision_l_hand_plate / collision_r_hand_plate,-0.0,0.0,0.0,1.0535,0.0101,0.0029,0.0,0.0002
+apptronik_apollo,small,2,True,,1.88,6.5,0.0283,2.8104,0.6026,15.3696,49.8588,0.6088,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.3594,0.0062,0.003,0.0,0.0002
+apptronik_apollo,small,3,False,torque,2.0,6.92,0.056,2.9441,1.0075,21.8322,122.502,0.9744,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.3683,0.0115,0.0038,0.0,0.0003
+apptronik_apollo,think,0,False,arms_collide cannot_reach,1.58,5.46,0.2192,2.5064,1.065,9.6352,55.1292,0.631,l_shoulder_aa,0.0,,0.0748,collision_l_hand_plate / collision_cylinder_r_arm,-0.0,0.0,0.0,1.9454,0.0102,0.0036,0.0,0.0002
+apptronik_apollo,think,1,False,torque arms_collide cannot_reach saturates,1.4,4.86,0.1516,2.5679,1.2277,15.7585,100.2084,1.1661,r_shoulder_ie,0.0,,0.0492,collision_l_hand_plate / collision_cylinder_r_arm,-0.0,0.0,0.0,1.9454,0.0279,0.0049,0.0263,0.0009
+apptronik_apollo,think,2,False,arms_collide cannot_reach,1.71,5.9,0.1971,2.5996,0.9716,13.2568,44.6444,0.551,r_shoulder_ie,0.0,,0.015,collision_l_hand_plate / collision_cylinder_r_arm,-0.0,0.0,0.0,1.8399,0.0083,0.003,0.0,0.0001
+apptronik_apollo,think,3,False,arms_collide cannot_reach,1.65,5.72,0.1731,2.6433,1.0923,13.74,47.6831,0.6421,r_shoulder_ie,0.0,,0.0377,collision_l_hand_plate / collision_cylinder_r_arm,-0.0,0.0,0.0,1.8441,0.0091,0.0031,0.0,0.0001
+apptronik_apollo,wave_hello,0,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.4647,7.1241,1.0061,120.8134,257.1898,2.0301,r_shoulder_aa,0.0,,0.0,,-0.0,0.0,0.0,1.4341,0.2341,0.0305,0.0691,0.0113
+apptronik_apollo,wave_hello,1,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.493,10.25,1.6607,171.0445,1470.4576,2.9853,r_shoulder_aa,0.0,,0.0,,-0.0,0.0,0.0,1.8461,0.6158,0.1142,0.2617,0.02
+apptronik_apollo,wave_hello,2,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.4222,6.2775,1.519,81.1972,454.9204,2.1215,r_shoulder_aa,0.0009,collision_r_hand_plate / collision_capsule_body_r_thigh,0.0,,-0.0,0.0,0.0,1.6609,0.3168,0.0572,0.1689,0.0102
+apptronik_apollo,wave_hello,3,False,speed acceleration jerk torque cannot_reach tracking saturates vibrates,2.0,6.92,0.4773,9.5801,1.2586,115.8772,955.2742,3.3255,r_shoulder_aa,0.0,,0.0,,-0.0,0.0,0.0,1.8976,0.482,0.1072,0.1925,0.017
+apptronik_apollo,welcome,0,False,torque cannot_reach saturates,1.47,5.08,0.2565,2.6431,1.218,15.872,102.6402,1.1476,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.2635,0.0537,0.0117,0.0612,0.0004
+apptronik_apollo,welcome,1,False,torque cannot_reach tracking saturates,1.58,5.46,0.3073,2.5301,0.9731,20.0056,86.5683,1.4517,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,1.0306,0.1897,0.0404,0.067,0.0013
+apptronik_apollo,welcome,2,False,torque cannot_reach,1.78,6.14,0.2274,2.7207,0.8744,14.2319,74.9682,0.8142,r_shoulder_ie,0.0,,0.0,,-0.0,0.0,0.0,0.9558,0.0085,0.0028,0.0,0.0003
+apptronik_apollo,welcome,3,False,torque arms_collide cannot_reach tracking saturates,1.85,6.4,0.2848,2.7494,0.9566,21.9928,104.0391,1.5693,r_shoulder_ie,0.0,,0.0363,collision_l_hand_plate / collision_r_hand_plate,-0.0,0.0,0.0,1.1035,0.1927,0.0359,0.0917,0.0017
+booster_t1,big,0,True,,2.0,6.92,0.0592,2.6964,0.9721,9.594,55.8645,0.1307,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.5068,0.0084,0.0021,0.0,0.0001
+booster_t1,big,1,True,,2.0,6.92,0.0546,2.6836,1.119,9.6219,55.6438,0.108,Left_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.8763,0.0038,0.0011,0.0,0.0001
+booster_t1,big,2,True,,1.63,5.64,0.0541,2.5511,1.0023,12.7702,74.3778,0.1265,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.0437,0.0082,0.0024,0.0,0.0001
+booster_t1,big,3,True,,1.77,6.14,0.06,2.8087,1.156,17.7123,132.1979,0.1312,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.3744,0.0112,0.0026,0.0,0.0002
+booster_t1,clap,0,False,speed acceleration jerk arms_collide,2.0,5.92,0.0595,3.9315,2.0577,34.6366,394.408,0.1445,Left_Shoulder_Pitch,0.0,,0.0233,left_hand_link#10 / right_hand_link#16,0.0001,0.0,0.0,1.659,0.0206,0.0061,0.0,0.0008
+booster_t1,clap,1,False,speed jerk arms_collide,2.0,5.92,0.045,5.3595,2.1434,29.546,371.1315,0.1335,Right_Shoulder_Pitch,0.0,,0.0156,left_hand_link#10 / right_hand_link#16,0.0002,0.0,0.0,1.7239,0.0142,0.005,0.0,0.0008
+booster_t1,clap,2,False,speed acceleration jerk,2.0,5.92,0.0716,3.267,1.821,39.2241,270.9993,0.1526,Left_Shoulder_Pitch,0.0,,0.0,,0.0,0.0,0.0,1.2628,0.0219,0.0055,0.0,0.0015
+booster_t1,clap,3,False,speed jerk,2.0,5.92,0.0924,3.2929,1.5396,27.2203,237.469,0.1541,Right_Shoulder_Pitch,0.0,,0.0,,0.0,0.0,0.0,1.289,0.0143,0.0049,0.0,0.0009
+booster_t1,emphasize,0,False,speed acceleration,2.0,6.92,0.0627,5.896,0.6314,59.6206,139.6292,0.0898,Right_Shoulder_Pitch,0.0,,0.0,,0.0459,0.0,0.0,1.235,0.0052,0.0018,0.0,0.0005
+booster_t1,emphasize,1,False,speed acceleration,2.0,6.92,0.0643,6.3791,1.3686,31.4662,182.6129,0.1315,Right_Shoulder_Pitch,0.0,,0.0,,0.152,0.0,0.0,2.3756,0.0249,0.0048,0.0,0.0003
+booster_t1,emphasize,2,True,,2.0,6.92,0.0628,2.6329,0.861,11.2603,64.5034,0.0956,Right_Shoulder_Pitch,0.0,,0.0,,0.1417,0.0,0.0,1.591,0.0078,0.0019,0.0,0.0001
+booster_t1,emphasize,3,False,speed,2.0,6.92,0.0634,3.1103,0.7937,13.639,71.2817,0.1214,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.734,0.0115,0.0039,0.0,0.0001
+booster_t1,explain,0,True,,1.86,7.36,0.0553,2.7187,1.1107,13.5495,71.1123,0.0552,Right_Shoulder_Roll,0.0,,0.0,,0.159,0.0,0.0,1.7257,0.0039,0.0012,0.0,0.0002
+booster_t1,explain,1,True,,1.0,3.96,0.0634,1.6985,0.709,19.1873,186.2098,0.0487,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,0.511,0.0062,0.0023,0.0,0.0002
+booster_t1,explain,2,False,speed,1.28,5.08,0.0592,2.5047,1.4496,20.209,136.666,0.063,Right_Shoulder_Roll,0.0,,0.0,,0.159,0.0,0.0,1.5436,0.0069,0.0024,0.0,0.0002
+booster_t1,explain,3,False,speed,1.06,4.18,0.0564,2.4584,1.7596,16.3836,173.7183,0.049,Right_Shoulder_Roll,0.0,,0.0,,0.159,0.0,0.0,1.5342,0.0059,0.0017,0.0,0.0002
+booster_t1,farewell,0,False,speed acceleration jerk,1.6,5.54,0.0635,2.6748,1.5979,31.3159,292.7056,0.1241,Left_Shoulder_Pitch,0.0,,0.0,,0.151,0.0,0.0,1.4395,0.0126,0.0034,0.0,0.0004
+booster_t1,farewell,1,True,,1.88,6.5,0.0631,2.5492,1.0474,10.677,54.2142,0.0535,Left_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.9326,0.005,0.0011,0.0,0.0001
+booster_t1,farewell,2,False,speed,2.0,6.92,0.0678,3.7282,1.0357,17.2219,104.5932,0.0645,Left_Shoulder_Pitch,0.0,,0.0,,0.1277,0.0,0.0,1.8915,0.0078,0.0018,0.0,0.0002
+booster_t1,farewell,3,False,speed,2.0,6.92,0.0657,3.3865,0.986,15.7201,78.7117,0.0671,Left_Shoulder_Pitch,0.0,,0.0,,0.1504,0.0,0.0,2.0129,0.0036,0.0012,0.0,0.0002
+booster_t1,hand_on_chest,0,False,speed,2.0,6.92,0.0506,3.1535,0.5391,14.2522,37.527,0.0742,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,2.0955,0.0068,0.0016,0.0,0.0001
+booster_t1,hand_on_chest,1,False,speed,2.0,6.92,0.0601,3.6818,0.7447,14.0672,52.3989,0.1299,Right_Shoulder_Pitch,0.0,,0.0,,0.1247,0.0,0.0,2.1562,0.0097,0.0024,0.0,0.0002
+booster_t1,hand_on_chest,2,False,speed,2.0,6.92,0.0658,5.3186,0.4466,29.2686,50.267,0.0807,Right_Shoulder_Pitch,0.0,,0.0,,0.1358,0.0,0.0,2.0742,0.0074,0.0016,0.0,0.0003
+booster_t1,hand_on_chest,3,False,speed,2.0,6.92,0.0604,4.2921,0.668,22.0624,42.0642,0.1005,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,2.0214,0.0071,0.0018,0.0,0.0002
+booster_t1,idle_talk,0,False,speed jerk,1.0,3.96,0.0599,2.2289,1.4442,22.0215,207.6622,0.0685,Right_Shoulder_Roll,0.0,,0.0,,0.159,0.0,0.0,1.2704,0.0132,0.0035,0.0,0.0002
+booster_t1,idle_talk,1,False,speed,1.21,4.8,0.0523,2.5606,1.4065,21.4298,180.3762,0.0696,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.1435,0.0092,0.0029,0.0,0.0002
+booster_t1,idle_talk,2,False,speed,1.07,4.26,0.0582,2.496,1.4506,19.8915,160.4414,0.0898,Left_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.1628,0.0155,0.0034,0.0,0.0004
+booster_t1,idle_talk,3,True,,1.61,6.36,0.0629,2.6162,0.9828,20.8987,119.5856,0.0647,Right_Shoulder_Pitch,0.0,,0.0,,0.1181,0.0,0.0,1.3577,0.0041,0.0017,0.0,0.0002
+booster_t1,point_forward,0,False,cannot_reach,2.0,6.92,0.1121,2.7558,1.2829,14.9477,80.8471,0.1211,Right_Shoulder_Pitch,0.0,,0.0,,0.0,0.0,0.0,1.3167,0.0126,0.0034,0.0,0.0005
+booster_t1,point_forward,1,True,,2.0,6.92,0.0563,2.9971,0.9948,9.3267,46.4488,0.1042,Right_Shoulder_Roll,0.0,,0.0,,0.0619,0.0,0.0,1.8307,0.0082,0.0019,0.0,0.0001
+booster_t1,point_forward,2,False,speed acceleration jerk,2.0,6.92,0.0624,8.322,1.0957,135.4884,453.3467,0.1415,Right_Shoulder_Roll,0.0,,0.0,,0.0098,0.0,0.0,1.6324,0.0144,0.0024,0.0,0.0014
+booster_t1,point_forward,3,False,speed,1.98,6.86,0.0608,3.1614,0.9469,24.1113,136.6402,0.1236,Right_Shoulder_Roll,0.0,,0.0,,0.0835,0.0,0.0,1.6164,0.0134,0.0032,0.0,0.0003
+booster_t1,point_left,0,False,speed acceleration jerk,2.0,6.92,0.062,9.6058,0.9764,127.2788,596.094,0.1322,Left_Shoulder_Roll,0.0,,0.0,,0.0333,0.0,0.0,1.5569,0.0203,0.0044,0.0,0.0011
+booster_t1,point_left,1,False,speed acceleration jerk,2.0,6.92,0.0645,6.7306,2.0803,141.1432,801.3279,0.1468,Left_Shoulder_Roll,0.0,,0.0,,0.1359,0.0,0.0,1.7632,0.0087,0.0022,0.0,0.0012
+booster_t1,point_left,2,False,speed acceleration jerk,2.0,6.92,0.0628,11.1888,2.0367,165.6811,813.052,0.1574,Left_Shoulder_Roll,0.0,,0.0,,0.0974,0.0,0.0,1.7792,0.0125,0.0027,0.0,0.0016
+booster_t1,point_left,3,False,speed acceleration,2.0,6.92,0.0609,5.8346,1.9209,30.4275,197.9217,0.1304,Left_Shoulder_Roll,0.0,,0.0,,0.0744,0.0,0.0,2.182,0.0063,0.0019,0.0,0.0003
+booster_t1,point_right,0,True,,2.0,6.92,0.0587,2.6668,0.9033,9.096,48.9062,0.1113,Right_Shoulder_Roll,0.0,,0.0,,0.0701,0.0,0.0,1.5796,0.0072,0.0018,0.0,0.0001
+booster_t1,point_right,1,False,speed,2.0,6.92,0.0632,3.9148,0.8586,17.8619,79.0278,0.1117,Right_Shoulder_Roll,0.0,,0.0,,0.0661,0.0,0.0,1.651,0.005,0.0017,0.0,0.0002
+booster_t1,point_right,2,False,speed acceleration,2.0,6.92,0.0596,5.8605,1.5302,41.1474,191.2192,0.1139,Right_Shoulder_Roll,0.0,,0.0,,0.0967,0.0,0.0,1.7515,0.0086,0.0021,0.0,0.0004
+booster_t1,point_right,3,False,speed acceleration,2.0,6.92,0.0616,6.363,1.3845,30.5323,149.0875,0.1324,Right_Shoulder_Roll,0.0,,0.0,,0.0879,0.0,0.0,2.0605,0.0071,0.0017,0.0,0.0003
+booster_t1,raise_both,0,False,speed acceleration jerk,2.0,6.92,0.0798,10.7831,3.7321,77.0992,629.4969,0.1134,Left_Shoulder_Roll,0.0,,0.0,,0.0001,0.0,0.0,3.2606,0.025,0.005,0.0,0.0009
+booster_t1,raise_both,1,False,speed acceleration jerk,2.0,6.92,0.081,17.7508,4.2009,164.111,1560.8295,0.1748,Left_Shoulder_Roll,0.0,,0.0,,0.0,0.0,0.0,2.9886,0.0296,0.0047,0.0,0.0021
+booster_t1,raise_both,2,False,speed acceleration jerk torque cannot_reach tracking vibrates,2.0,6.92,0.1668,17.8658,3.5657,211.4086,1762.6982,0.8343,Left_Shoulder_Roll,0.0,,0.0,,0.0,0.0,0.0,2.7936,0.1518,0.0218,0.0,0.0167
+booster_t1,raise_both,3,False,speed acceleration jerk,2.0,6.92,0.0658,7.6145,2.8578,40.6744,354.3917,0.1089,Right_Shoulder_Pitch,0.0,,0.0,,0.1367,0.0,0.0,3.0454,0.0219,0.0044,0.0,0.0004
+booster_t1,shrug,0,False,speed,2.0,5.92,0.0622,2.7048,1.3102,9.3141,47.4489,0.1022,Left_Shoulder_Roll,0.0,,0.0,,0.159,0.0,0.0,1.5854,0.0041,0.0014,0.0,0.0001
+booster_t1,shrug,1,False,speed,2.0,5.92,0.0631,2.759,1.4352,13.8173,83.7516,0.0871,Left_Shoulder_Roll,0.0,,0.0,,0.1571,0.0,0.0,1.1317,0.0063,0.0017,0.0,0.0001
+booster_t1,shrug,2,False,speed,1.73,5.12,0.0635,2.5601,1.6621,16.876,86.4774,0.1203,Right_Shoulder_Roll,0.0,,0.0,,0.1572,0.0,0.0,1.999,0.0054,0.002,0.0,0.0001
+booster_t1,shrug,3,False,speed,1.64,4.86,0.0638,2.7162,1.636,17.7685,84.8053,0.1158,Left_Shoulder_Roll,0.0,,0.0,,0.1479,0.0,0.0,1.558,0.0035,0.0015,0.0,0.0001
+booster_t1,small,0,True,,1.4,4.84,0.0567,2.5566,0.8712,14.5219,110.5262,0.1093,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.0676,0.0068,0.0019,0.0,0.0001
+booster_t1,small,1,True,,1.91,6.62,0.0574,2.9095,0.9254,16.3892,84.9141,0.1162,Right_Shoulder_Pitch,0.0,,0.0,,0.0892,0.0,0.0,1.1643,0.0091,0.0022,0.0,0.0002
+booster_t1,small,2,True,,1.9,6.58,0.0588,2.8248,0.7961,15.8393,61.6985,0.0855,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.4823,0.004,0.0011,0.0,0.0002
+booster_t1,small,3,False,speed,1.94,6.72,0.0616,2.7039,1.3817,16.2724,118.9406,0.1052,Left_Shoulder_Pitch,0.0,,0.0,,0.1268,0.0,0.0,1.445,0.0081,0.0027,0.0,0.0002
+booster_t1,think,0,True,,1.79,6.2,0.0613,2.5219,1.126,6.8801,34.5347,0.1221,Right_Shoulder_Pitch,0.0,,0.0,,0.0389,0.0,0.0,2.014,0.0086,0.0024,0.0,0.0001
+booster_t1,think,1,True,,1.56,5.42,0.0565,2.5277,1.1965,13.853,78.0809,0.1217,Right_Shoulder_Pitch,0.0,,0.0,,0.0207,0.0,0.0,1.9688,0.017,0.004,0.0,0.0002
+booster_t1,think,2,True,,1.87,6.48,0.0589,2.5846,0.9167,11.8911,43.4113,0.1117,Right_Shoulder_Pitch,0.0,,0.0,,0.0814,0.0,0.0,1.8608,0.0073,0.0018,0.0,0.0001
+booster_t1,think,3,True,,1.7,5.88,0.0545,2.6242,1.1288,13.271,66.2598,0.1092,Right_Shoulder_Pitch,0.0,,0.0,,0.0094,0.0,0.0,1.8655,0.0079,0.0023,0.0,0.0001
+booster_t1,wave_hello,0,False,speed acceleration,2.0,6.92,0.0652,3.2804,1.6292,39.4531,156.4161,0.0919,Right_Shoulder_Pitch,0.0,,0.0,,0.0852,0.0,0.0,1.8152,0.0073,0.0022,0.0,0.0003
+booster_t1,wave_hello,1,False,speed acceleration jerk,2.0,6.92,0.0707,4.9445,2.5599,56.2968,477.3018,0.0991,Right_Shoulder_Pitch,0.0,,0.0,,0.0591,0.0,0.0,1.8389,0.0171,0.0042,0.0,0.0006
+booster_t1,wave_hello,2,False,speed acceleration jerk hits_body,2.0,6.92,0.0633,4.9189,2.1598,58.7449,448.0356,0.1392,Right_Shoulder_Pitch,0.0109,right_hand_link#16 / Hip_Yaw_Right#30,0.0,,0.081,0.0,0.0,2.0198,0.0102,0.0036,0.0,0.0007
+booster_t1,wave_hello,3,False,speed,2.0,6.92,0.0631,3.6635,1.5109,23.6472,165.0441,0.103,Right_Shoulder_Pitch,0.0,,0.0,,0.1342,0.0,0.0,1.9557,0.0102,0.0027,0.0,0.0003
+booster_t1,welcome,0,False,speed,1.59,5.52,0.0635,2.5956,1.3465,13.8688,79.9561,0.0995,Right_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.1797,0.0094,0.002,0.0,0.0001
+booster_t1,welcome,1,True,,1.65,5.72,0.0631,2.5312,1.2089,7.9332,52.7239,0.1043,Right_Shoulder_Pitch,0.0,,0.0,,0.0895,0.0,0.0,1.4831,0.0066,0.0024,0.0,0.0001
+booster_t1,welcome,2,True,,1.76,6.08,0.0624,2.7199,0.8948,14.3284,84.4444,0.1083,Left_Shoulder_Pitch,0.0,,0.0,,0.159,0.0,0.0,1.054,0.0077,0.0017,0.0,0.0001
+booster_t1,welcome,3,False,speed,1.72,5.96,0.0645,2.6295,1.3696,15.0463,97.7364,0.1067,Right_Shoulder_Pitch,0.0,,0.0,,0.1254,0.0,0.0,1.118,0.0117,0.0029,0.0,0.0002
