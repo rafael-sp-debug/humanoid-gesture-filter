@@ -23,7 +23,7 @@ shapes from its body tree, dynamics from MuJoCo's inverse dynamics and a 1 kHz c
 ![Kimodo](https://img.shields.io/badge/NVIDIA_Kimodo-text--to--motion-76B900?logo=nvidia&logoColor=white)
 ![Robots](https://img.shields.io/badge/Robots-G1_%7C_H1_%7C_T1_%7C_Apollo-555555)
 ![Tests](https://img.shields.io/badge/tests-15_passing-2E7D32)
-![License](https://img.shields.io/badge/License-MIT-blue)
+![License](https://img.shields.io/badge/License-Apache_2.0-blue)
 
 ---
 
@@ -402,7 +402,7 @@ humanoid-gesture-filter/
 
 ## License
 
-MIT for the code. See [LICENSE](LICENSE). The candidates in `data/kimodo_g1/` were generated with
+Apache License 2.0 for the code. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The candidates in `data/kimodo_g1/` were generated with
 Kimodo-G1-RP-v1, released under the NVIDIA Open Model License; read that licence before using them commercially.
 Robot models are from MuJoCo Menagerie under their own licences (BSD-3-Clause for the Unitree G1 and H1,
 Apache-2.0 for the Apptronik Apollo and Booster T1); see [docs/media/CREDITS.md](docs/media/CREDITS.md).
